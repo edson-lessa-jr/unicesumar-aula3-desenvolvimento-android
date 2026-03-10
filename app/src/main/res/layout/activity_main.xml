@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+    Layout Principal (MainActivity)
+    
+    Este layout demonstra:
+    - LinearLayout como container principal
+    - Uso de IDs com @+id/...
+    - layout_width e layout_height (match_parent, wrap_content)
+    - TextView para exibir texto
+    - Button para navegação
+    
+    Estrutura:
+    - LinearLayout vertical contém:
+      - TextView com título
+      - ScrollView com LinearLayout horizontal de botões
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main_container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F5F5F5">
+
+    <!-- 
+        TextView para o título principal
+        - match_parent: ocupa toda a largura disponível
+        - wrap_content: altura se ajusta ao conteúdo
+        - ID: usado para referenciar este elemento no código Kotlin
+    -->
+    <TextView
+        android:id="@+id/tv_main_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/main_title"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#1976D2"
+        android:gravity="center"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Subtítulo descritivo -->
+    <TextView
+        android:id="@+id/tv_main_subtitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/main_subtitle"
+        android:textSize="14sp"
+        android:textColor="#666666"
+        android:gravity="center"
+        android:layout_marginBottom="24dp" />
+
+    <!-- 
+        ScrollView permite rolagem se o conteúdo exceder a tela
+        Necessário quando temos muitos botões
+    -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <!-- 
+            LinearLayout interno com orientação vertical
+            Contém todos os botões de navegação
+        -->
+        <LinearLayout
+            android:id="@+id/buttons_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <!-- 
+                Button 1: LinearLayout
+                - ID: btn_linear_layout (usado para encontrar o elemento)
+                - layout_width: match_parent (ocupa toda a largura)
+                - layout_height: wrap_content (altura do texto + padding)
+            -->
+            <Button
+                android:id="@+id/btn_linear_layout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_linear_layout"
+                android:layout_margin="8dp"
+                android:padding="16dp"
+                android:textSize="16sp"
+                android:backgroundTint="#4CAF50" />
+
+            <!-- Button 2: RelativeLayout -->
+            <Button
+                android:id="@+id/btn_relative_layout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_relative_layout"
+                android:layout_margin="8dp"
+                android:padding="16dp"
+                android:textSize="16sp"
+                android:backgroundTint="#FF9800" />
+
+            <!-- Button 3: ConstraintLayout -->
+            <Button
+                android:id="@+id/btn_constraint_layout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_constraint_layout"
+                android:layout_margin="8dp"
+                android:padding="16dp"
+                android:textSize="16sp"
+                android:backgroundTint="#2196F3" />
+
+            <!-- Button 4: ListView -->
+            <Button
+                android:id="@+id/btn_list_view"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_list_view"
+                android:layout_margin="8dp"
+                android:padding="16dp"
+                android:textSize="16sp"
+                android:backgroundTint="#9C27B0" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <!-- 
+        TextView informativo no rodapé
+        - layout_marginTop: espaço acima do elemento
+        - textColor: cor do texto (cinza claro)
+    -->
+    <TextView
+        android:id="@+id/tv_footer_info"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/msg_select_layout"
+        android:textSize="12sp"
+        android:textColor="#999999"
+        android:gravity="center"
+        android:layout_marginTop="16dp" />
+
+</LinearLayout>

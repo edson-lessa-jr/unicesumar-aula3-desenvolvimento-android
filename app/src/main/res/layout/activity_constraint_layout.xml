@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+    ConstraintLayout - Exemplo Educacional
+    
+    ConstraintLayout usa restrições (constraints) para posicionar elementos:
+    - app:layout_constraintTop_toTopOf: restrição ao topo
+    - app:layout_constraintBottom_toBottomOf: restrição ao fundo
+    - app:layout_constraintLeft_toLeftOf: restrição à esquerda
+    - app:layout_constraintRight_toRightOf: restrição à direita
+    - app:layout_constraintStart_toStartOf: restrição ao início (RTL-aware)
+    - app:layout_constraintEnd_toEndOf: restrição ao fim (RTL-aware)
+    - app:layout_constraintHorizontal_bias: bias horizontal (0.0 a 1.0)
+    - app:layout_constraintVertical_bias: bias vertical (0.0 a 1.0)
+    
+    Vantagens:
+    - Layouts mais flexíveis e responsivos
+    - Melhor performance que layouts aninhados
+    - Fácil de usar no Android Studio com visual editor
+-->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/constraint_main_container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#E1F5FE">
+
+    <!-- 
+        Título
+        Restringido ao topo e centralizado horizontalmente
+    -->
+    <TextView
+        android:id="@+id/tv_constraint_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/constraint_layout_title"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#2196F3"
+        android:gravity="center"
+        android:layout_marginBottom="8dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent" />
+
+    <!-- Descrição -->
+    <TextView
+        android:id="@+id/tv_constraint_desc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/constraint_layout_desc"
+        android:textSize="14sp"
+        android:textColor="#666666"
+        android:gravity="center"
+        android:layout_marginBottom="16dp"
+        app:layout_constraintTop_toBottomOf="@id/tv_constraint_title"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent" />
+
+    <!-- Divisor visual -->
+    <View
+        android:id="@+id/divider_constraint"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#CCCCCC"
+        android:layout_marginBottom="16dp"
+        app:layout_constraintTop_toBottomOf="@id/tv_constraint_desc"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent" />
+
+    <!-- 
+        ELEMENTO 1: Restrito ao topo
+        Posicionado no topo com margem
+    -->
+    <TextView
+        android:id="@+id/tv_constraint_top"
+        android:layout_width="200dp"
+        android:layout_height="60dp"
+        android:text="@string/constraint_top"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:background="#2196F3"
+        android:gravity="center"
+        android:layout_marginTop="16dp"
+        app:layout_constraintTop_toBottomOf="@id/divider_constraint"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent" />
+
+    <!-- 
+        ELEMENTO 2: Centralizado
+        Posicionado no centro vertical e horizontal
+        Usa bias para posicionamento preciso
+    -->
+    <TextView
+        android:id="@+id/tv_constraint_center"
+        android:layout_width="200dp"
+        android:layout_height="60dp"
+        android:text="@string/constraint_center"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:background="#4CAF50"
+        android:gravity="center"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintVertical_bias="0.5"
+        app:layout_constraintHorizontal_bias="0.5" />
+
+    <!-- 
+        ELEMENTO 3: Restrito ao fundo
+        Posicionado no fundo com margem
+    -->
+    <TextView
+        android:id="@+id/tv_constraint_bottom"
+        android:layout_width="200dp"
+        android:layout_height="60dp"
+        android:text="@string/constraint_bottom"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:background="#FF5722"
+        android:gravity="center"
+        android:layout_marginBottom="80dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent" />
+
+    <!-- Explicação sobre ConstraintLayout -->
+    <TextView
+        android:id="@+id/tv_constraint_explanation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/constraint_explanation"
+        android:textSize="12sp"
+        android:textColor="#999999"
+        android:textStyle="italic"
+        android:gravity="center"
+        android:layout_marginBottom="16dp"
+        app:layout_constraintBottom_toTopOf="@id/btn_back_constraint" />
+
+    <!-- Botão para voltar -->
+    <Button
+        android:id="@+id/btn_back_constraint"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/btn_back"
+        android:padding="12dp"
+        android:backgroundTint="#2196F3"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

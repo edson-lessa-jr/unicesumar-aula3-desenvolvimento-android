@@ -1,0 +1,52 @@
+# Build artifacts
+bin/
+gen/
+out/
+build/
+.gradle/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/gradle.xml
+.idea/assetWizardSettings.xml
+.idea/dictionaries
+.idea/libraries
+.idea/caches
+.idea/modules.xml
+.idea/deploymentTargetDropDown.xml
+
+# Local configuration files
+local.properties
+.DS_Store
+
+# Android-specific ignores
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+app/debug/
+app/release/
+
+# Log files
+*.log
+
+# Kotlin / Java
+*.kt.bak
+*.class
+
+# Temporary files
+*~
+*.swp
+*.tmp
+
+# Profiling
+*.hprof

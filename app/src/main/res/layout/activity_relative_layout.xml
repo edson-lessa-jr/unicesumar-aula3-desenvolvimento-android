@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+    RelativeLayout - Exemplo Educacional
+    
+    RelativeLayout posiciona elementos em relação uns aos outros:
+    - android:layout_alignParentTop: alinha ao topo do pai
+    - android:layout_alignParentBottom: alinha ao fundo do pai
+    - android:layout_alignParentLeft: alinha à esquerda do pai
+    - android:layout_alignParentRight: alinha à direita do pai
+    - android:layout_centerInParent: centraliza no pai
+    - android:layout_below: posiciona abaixo de outro elemento
+    - android:layout_toRightOf: posiciona à direita de outro elemento
+    - android:layout_above: posiciona acima de outro elemento
+    - android:layout_toLeftOf: posiciona à esquerda de outro elemento
+-->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/relative_main_container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#FFF3E0">
+
+    <!-- 
+        Cabeçalho: Título e descrição
+        Posicionado no topo do layout
+    -->
+    <TextView
+        android:id="@+id/tv_relative_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:text="@string/relative_layout_title"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#FF9800"
+        android:gravity="center"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Descrição abaixo do título -->
+    <TextView
+        android:id="@+id/tv_relative_desc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_relative_title"
+        android:text="@string/relative_layout_desc"
+        android:textSize="14sp"
+        android:textColor="#666666"
+        android:gravity="center"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Divisor visual -->
+    <View
+        android:id="@+id/divider"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_below="@id/tv_relative_desc"
+        android:background="#CCCCCC"
+        android:layout_marginBottom="16dp" />
+
+    <!-- 
+        ELEMENTO CENTRAL
+        Posicionado no centro do layout
+        Este é o ponto de referência para outros elementos
+    -->
+    <TextView
+        android:id="@+id/tv_center"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_below="@id/divider"
+        android:layout_centerHorizontal="true"
+        android:text="@string/center_text"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:background="#FF9800"
+        android:gravity="center"
+        android:layout_marginBottom="16dp" />
+
+    <!-- 
+        CANTO SUPERIOR ESQUERDO
+        Posicionado acima e à esquerda do elemento central
+    -->
+    <TextView
+        android:id="@+id/tv_top_left"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_above="@id/tv_center"
+        android:layout_toLeftOf="@id/tv_center"
+        android:layout_marginRight="8dp"
+        android:layout_marginBottom="8dp"
+        android:text="@string/top_left"
+        android:textSize="12sp"
+        android:padding="8dp"
+        android:background="#FFCC80"
+        android:textColor="#333333" />
+
+    <!-- 
+        CANTO SUPERIOR DIREITO
+        Posicionado acima e à direita do elemento central
+    -->
+    <TextView
+        android:id="@+id/tv_top_right"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_above="@id/tv_center"
+        android:layout_toRightOf="@id/tv_center"
+        android:layout_marginLeft="8dp"
+        android:layout_marginBottom="8dp"
+        android:text="@string/top_right"
+        android:textSize="12sp"
+        android:padding="8dp"
+        android:background="#FFCC80"
+        android:textColor="#333333" />
+
+    <!-- 
+        CANTO INFERIOR ESQUERDO
+        Posicionado abaixo e à esquerda do elemento central
+    -->
+    <TextView
+        android:id="@+id/tv_bottom_left"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_center"
+        android:layout_toLeftOf="@id/tv_center"
+        android:layout_marginRight="8dp"
+        android:layout_marginTop="8dp"
+        android:text="@string/bottom_left"
+        android:textSize="12sp"
+        android:padding="8dp"
+        android:background="#FFCC80"
+        android:textColor="#333333" />
+
+    <!-- 
+        CANTO INFERIOR DIREITO
+        Posicionado abaixo e à direita do elemento central
+    -->
+    <TextView
+        android:id="@+id/tv_bottom_right"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_center"
+        android:layout_toRightOf="@id/tv_center"
+        android:layout_marginLeft="8dp"
+        android:layout_marginTop="8dp"
+        android:text="@string/bottom_right"
+        android:textSize="12sp"
+        android:padding="8dp"
+        android:background="#FFCC80"
+        android:textColor="#333333" />
+
+    <!-- 
+        ELEMENTO ABAIXO DO CENTRO
+        Posicionado abaixo do elemento central e centralizado horizontalmente
+    -->
+    <TextView
+        android:id="@+id/tv_below_center"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_bottom_left"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp"
+        android:text="@string/below_center"
+        android:textSize="12sp"
+        android:padding="8dp"
+        android:background="#FFB74D"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold" />
+
+    <!-- Explicação sobre RelativeLayout -->
+    <TextView
+        android:id="@+id/tv_relative_explanation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_above="@id/btn_back_relative"
+        android:text="@string/relative_explanation"
+        android:textSize="12sp"
+        android:textColor="#999999"
+        android:textStyle="italic"
+        android:gravity="center"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Botão para voltar -->
+    <Button
+        android:id="@+id/btn_back_relative"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:text="@string/btn_back"
+        android:padding="12dp"
+        android:backgroundTint="#FF9800" />
+
+</RelativeLayout>

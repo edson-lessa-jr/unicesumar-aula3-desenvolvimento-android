@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.LayoutsEducacional">
+
+        <!-- Activity Principal - Demonstra os diferentes tipos de layouts -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Activity para demonstrar LinearLayout -->
+        <activity
+            android:name=".LinearLayoutActivity"
+            android:exported="false"
+            android:label="@string/linear_layout_title" />
+
+        <!-- Activity para demonstrar RelativeLayout -->
+        <activity
+            android:name=".RelativeLayoutActivity"
+            android:exported="false"
+            android:label="@string/relative_layout_title" />
+
+        <!-- Activity para demonstrar ConstraintLayout -->
+        <activity
+            android:name=".ConstraintLayoutActivity"
+            android:exported="false"
+            android:label="@string/constraint_layout_title" />
+
+        <!-- Activity para demonstrar ListView -->
+        <activity
+            android:name=".ListViewActivity"
+            android:exported="false"
+            android:label="@string/list_view_title" />
+
+    </application>
+
+</manifest>

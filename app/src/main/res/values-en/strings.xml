@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Application Name -->
+    <string name="app_name">Layouts Educational</string>
+
+    <!-- Main Menu -->
+    <string name="main_title">Android Layouts Examples</string>
+    <string name="main_subtitle">Learn about LinearLayout, RelativeLayout and ConstraintLayout</string>
+    <string name="btn_linear_layout">LinearLayout</string>
+    <string name="btn_relative_layout">RelativeLayout</string>
+    <string name="btn_constraint_layout">ConstraintLayout</string>
+    <string name="btn_list_view">ListView with Adapter</string>
+
+    <!-- LinearLayout Activity -->
+    <string name="linear_layout_title">LinearLayout - Sequence</string>
+    <string name="linear_layout_desc">Elements are organized in sequence (horizontal or vertical)</string>
+    <string name="linear_vertical">Vertical Orientation</string>
+    <string name="linear_horizontal">Horizontal Orientation</string>
+    <string name="item_1">Item 1</string>
+    <string name="item_2">Item 2</string>
+    <string name="item_3">Item 3</string>
+    <string name="weight_explanation">Notice how weight distributes available space</string>
+
+    <!-- RelativeLayout Activity -->
+    <string name="relative_layout_title">RelativeLayout - Relations</string>
+    <string name="relative_layout_desc">Elements are positioned relative to each other</string>
+    <string name="center_text">Centered</string>
+    <string name="top_left">Top Left Corner</string>
+    <string name="top_right">Top Right Corner</string>
+    <string name="bottom_left">Bottom Left Corner</string>
+    <string name="bottom_right">Bottom Right Corner</string>
+    <string name="below_center">Below Center</string>
+    <string name="relative_explanation">Use android:layout_below, android:layout_toRightOf, etc.</string>
+
+    <!-- ConstraintLayout Activity -->
+    <string name="constraint_layout_title">ConstraintLayout - Constraints</string>
+    <string name="constraint_layout_desc">Flexible positioning with constraints</string>
+    <string name="constraint_top">Constrained to top</string>
+    <string name="constraint_center">Centered with constraints</string>
+    <string name="constraint_bottom">Constrained to bottom</string>
+    <string name="constraint_explanation">Constraints allow responsive and flexible layouts</string>
+
+    <!-- ListView Activity -->
+    <string name="list_view_title">ListView with Adapter</string>
+    <string name="list_view_desc">Displays a list of items using an Adapter</string>
+    <string name="item_prefix">Subject</string>
+    <string name="item_0">Predictive Analysis</string>
+    <string name="item_1_list">Data Classification</string>
+    <string name="item_2_list">Machine Learning</string>
+    <string name="item_3_list">Applied Statistics</string>
+    <string name="item_4_list">Data Visualization</string>
+    <string name="item_5_list">Database</string>
+    <string name="list_explanation">Click on an item to see more details</string>
+
+    <!-- Buttons and Actions -->
+    <string name="btn_back">Back</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_next">Next</string>
+
+    <!-- Messages -->
+    <string name="msg_item_selected">Selected item:</string>
+    <string name="msg_welcome">Welcome to the Educational Layouts app!</string>
+    <string name="msg_select_layout">Select a layout to learn:</string>
+
+    <!-- Styles and Themes -->
+    <string name="theme_name">Educational Theme</string>
+</resources>
